@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Welcome to BrightWave Solutions, your trusted digital partner.">
+  <title>BrightWave Solutions | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="logo" href="#home">BrightWave<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <p class="eyebrow">WELCOME TO BRIGHTWAVE</p>
+        <h1>Ideas that move<br><span>your business forward.</span></h1>
+        <p class="hero-text">We help people and businesses turn ambitious ideas into practical digital solutions.</p>
+        <a class="button" href="#services">Explore our services</a>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <p class="eyebrow">WHO WE ARE</p>
+      <h2>Built around your goals</h2>
+      <p class="section-intro">BrightWave Solutions is a customer-focused team committed to reliable service, thoughtful design, and lasting results. We believe great work starts with listening.</p>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="container">
+        <p class="eyebrow">WHAT WE DO</p>
+        <h2>Our services</h2>
+        <div class="service-grid">
+          <article class="service-card"><div class="service-icon">✦</div><h3>Web Design</h3><p>Clean, responsive websites that make a strong first impression.</p></article>
+          <article class="service-card"><div class="service-icon">⌘</div><h3>Development</h3><p>Useful digital experiences built with modern web technologies.</p></article>
+          <article class="service-card"><div class="service-icon">◎</div><h3>Support</h3><p>Friendly guidance to help your digital projects keep moving.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <p class="eyebrow">GET IN TOUCH</p>
+      <h2>Let's start a conversation</h2>
+      <p class="section-intro">Have a question or an idea? Send us a message and our team will be happy to hear from you.</p>
+      <form id="contactForm" class="contact-form">
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" placeholder="Enter your name" required>
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="How can we help?" required></textarea>
+        <button class="button" type="submit">Send message</button>
+        <p id="formMessage" class="form-message" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="logo footer-logo" href="#home">BrightWave<span>.</span></a>
+      <p>© <span id="year"></span> BrightWave Solutions. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
